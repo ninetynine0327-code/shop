@@ -1,0 +1,66 @@
+/* การตั้งค่าหน้าจอหลัก */
+body {
+  background-color: #F8F5F2; /* สีพื้นหลังเข้มตามภาพตัวอย่าง */
+  color: #ffffff;
+}
+
+/* สไตล์ Card สินค้า */
+.card {
+  background-color: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  border-color: #4CAF50;
+}
+
+/* ปุ่มสั่งซื้อ (สไตล์ Gradient ตามที่คุณต้องการ) */
+.btn-order {
+  background: linear-gradient(135deg, #4CAF50 0%, #2E7D32 100%);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  width: 100%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-order:hover {
+  filter: brightness(1.2);
+  box-shadow: 0 4px 15px rgba(76, 175, 80, 0.4);
+}
+
+/* Navigation Links */
+.nav-link-custom {
+  color: #4CAF50;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.1rem;
+}
+
+.nav-link-custom:hover {
+  color: #81C784;
+}
+
+/* ปุ่ม Filter หมวดหมู่ */
+.btn-filter {
+  background: transparent;
+  color: #888;
+  border: 1px solid #444;
+  padding: 8px 25px;
+  margin: 0 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-filter.active {
+  background: #333;
+  color: white;
+  border-color: #eee;
+}
+

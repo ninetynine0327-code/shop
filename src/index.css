@@ -1,0 +1,131 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+/* src/index.css */
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background-color: #1a1a1a; /* พื้นหลังสีเข้มตามภาพ */
+  color: #ffffff;
+}
+
+body {
+  margin: 0;
+  display: block; /* เปลี่ยนจาก flex เป็น block เพื่อให้ scroll ได้ปกติ */
+  min-width: 320px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ปรับแต่งหัวข้อ */
+h1, h2 {
+  color: #4CAF50; /* สีเขียวธีมสุขภาพ */
+}
+/* src/App.css */
+.card {
+  background-color: #2a2a2a; /* พื้นหลัง Card สีเทาเข้ม */
+  border: 1px solid #3d3d3d;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.card:hover {
+  transform: translateY(-5px); /* เอฟเฟกต์ยกตัวเมื่อเอาเมาส์วาง */
+}
+
+.card-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.text-pink {
+  color: #ffffff; /* ปรับสีชื่อสินค้าให้ชัดเจน */
+}
+
+/* สไตล์ของปุ่มสั่งเลย */
+.btn-order {
+  background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+  border: none;
+  color: #333;
+  font-weight: bold;
+  padding: 8px 20px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-order:hover {
+  background: linear-gradient(135deg, #fecfef 0%, #ff9a9e 100%);
+  box-shadow: 0 4px 15px rgba(255, 154, 158, 0.4);
+}
