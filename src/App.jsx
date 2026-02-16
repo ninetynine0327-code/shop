@@ -55,7 +55,9 @@ function Home({ products }) {
 }
 
 function Team() {
-  return <div className="team-container"><h2>ผู้เชี่ยวชาญด้านอัญมณี</h2>{/* ใส่ UserCard ตรงนี้ */}</div>
+  return <div className="team-container"><h2>ผู้เชี่ยวชาญด้านอัญมณี</h2>{ }</div>
+  
+  
 }
 
 export default App

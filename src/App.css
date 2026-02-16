@@ -1,4 +1,3 @@
-/* การตั้งค่าหน้าจอหลัก */
 body {
   background-color: #F8F5F2; /* สีพื้นหลังเข้มตามภาพตัวอย่าง */
   color: #ffffff;
@@ -63,4 +62,3 @@ body {
   color: white;
   border-color: #eee;
 }
-
